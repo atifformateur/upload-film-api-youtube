@@ -1,0 +1,90 @@
+# ============================================
+# Gitignore global - Projet API YouTube
+# ============================================
+
+# Dépendances Node.js
+node_modules/
+package-lock.json
+
+# Variables d'environnement (IMPORTANT - contient des secrets)
+.env
+.env.local
+.env.*.local
+
+# Dossier de test à la racine (ne pas commiter)
+/doc/
+
+# ============================================
+# Backend
+# ============================================
+
+# Uploads (fichiers uploadés par les utilisateurs)
+back/uploads/
+
+# Logs
+back/*.log
+back/npm-debug.log*
+
+# ============================================
+# Frontend
+# ============================================
+
+# Build de production
+front/dist/
+front/build/
+
+# Logs frontend
+front/*.log
+front/npm-debug.log*
+
+# ============================================
+# IDE & Éditeurs
+# ============================================
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Cursor
+.cursor/
+
+# IntelliJ / WebStorm
+.idea/
+*.iml
+
+# ============================================
+# Système d'exploitation
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.Trash-*
+
+# ============================================
+# Divers
+# ============================================
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Coverage (tests)
+coverage/
+.nyc_output/
